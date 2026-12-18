@@ -1,0 +1,9 @@
+# secrets and personal data — never commit
+.env
+data/*
+!data/.gitkeep
+# build / cache
+__pycache__/
+*.pyc
+.pytest_cache/
+*.zip
